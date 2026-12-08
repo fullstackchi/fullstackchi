@@ -1,14 +1,6 @@
 <img src="./assets/terminal.svg" width="100%" alt="whoami, focus areas">
 
-I like the part of engineering where architecture meets experience: clean service boundaries, dependable data flows, practical automation, and interfaces with enough personality to be remembered.
-
-<br>
-
-### stack
-
 <img src="./assets/stack.svg" width="100%" alt="typescript, node.js, nestjs, postgresql, prisma, jwt, rest, vue, react, vite, python, go, docker, linux, powershell, git">
-
-### activity
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fullstackchi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=e8e8e8&icon_color=8a8a8a&text_color=8a8a8a&ring_color=e8e8e8" alt="GitHub stats"> <img width="49%" src="https://streak-stats.demolab.com?user=fullstackchi&hide_border=true&background=000000&ring=E8E8E8&fire=E8E8E8&currStreakLabel=E8E8E8&sideLabels=8A8A8A&dates=5C5C5C&currStreakNum=E8E8E8&sideNums=E8E8E8&stroke=1C1C1C" alt="GitHub streak">
 
